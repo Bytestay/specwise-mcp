@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/Bytestay/specwise-mcp/compare/bytestay-specwise-mcp-v0.2.10...bytestay-specwise-mcp-v0.2.11) (2026-12-10)
+
+
+### Documentation
+
+* add a demo screenshot under the README title ([#22](https://github.com/Bytestay/specwise-mcp/issues/22)) ([131d25f](https://github.com/Bytestay/specwise-mcp/commit/131d25ff687649e22c8dd09e35d86422be4a41eb))
+
 ## [0.2.10](https://github.com/Bytestay/specwise-mcp/compare/bytestay-specwise-mcp-v0.2.9...bytestay-specwise-mcp-v0.2.10) (2026-11-23)
 
 
