@@ -11,6 +11,8 @@
 [![Glama](https://glama.ai/mcp/servers/Bytestay/specwise-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Bytestay/specwise-mcp)
 [![Specwise MCP server](https://mcprush.com/badge/bytestay-specwise-mcp/card.svg)](https://mcprush.com/to/bytestay-specwise-mcp?ref=badge)
 
+![Claude Code calls Specwise to compare two versions of an OpenAPI spec and lists each change as breaking, non-breaking or info, with a semver suggestion](https://raw.githubusercontent.com/Bytestay/specwise-mcp/main/docs/demo.png)
+
 Let your coding agent check an API contract: validate an OpenAPI document, find the breaking changes between two versions (also against git), and validate JSON Schemas and data.
 
 The server is open source (MIT). It calls the [Specwise API](https://specwise.bytestay.pt), which is paid, with a free plan.
